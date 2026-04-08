@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bambu Filament Manager</title>
+  <link rel="stylesheet" href="./styles/app.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">Local-First Filament Dashboard</span>
+        <h1>Bambu Filament Manager</h1>
+        <p>
+          Track the full catalog, your owned inventory, open rolls, low-stock spools, wishlist items,
+          and per-project usage in a clean Bambu Studio-inspired workspace.
+        </p>
+      </div>
+
+      <div class="hero-actions">
+        <button class="ghost-button" id="importDataButton" type="button">Import JSON</button>
+        <button class="ghost-button" id="saveJsonButton" type="button">Save JSON Files</button>
+        <button class="ghost-button" id="backupDataButton" type="button">Download Backup</button>
+        <button class="danger-button" id="resetDataButton" type="button">Reset Local Changes</button>
+      </div>
+    </header>
+
+    <section class="source-bar" id="sourceStatus"></section>
+    <section class="status-banner" id="appStatus" hidden aria-live="polite"></section>
+
+    <section class="toolbar-panel">
+      <div class="toolbar-grid">
+        <label class="field wide-field">
+          <span>Search</span>
+          <input id="searchInput" type="search" placeholder="Search by material, color, notes, or brand">
+        </label>
+
+        <label class="field">
+          <span>Material Family</span>
+          <select id="familyFilter">
+            <option value="all">All families</option>
+          </select>
+        </label>
+
+        <label class="toggle">
+          <input id="ownedOnlyFilter" type="checkbox">
+          <span>Owned only</span>
+        </label>
+
+        <label class="toggle">
+          <input id="openOnlyFilter" type="checkbox">
+          <span>Open only</span>
+        </label>
+
+        <label class="toggle">
+          <input id="lowOnlyFilter" type="checkbox">
+          <span>Low stock only</span>
+        </label>
+
+        <label class="toggle">
+          <input id="amsOnlyFilter" type="checkbox">
+          <span>AMS compatible</span>
+        </label>
+      </div>
+    </section>
+
+    <section class="stats-grid" id="statsGrid"></section>
+
+    <section class="main-panel">
+      <div class="panel-topbar">
+        <nav class="view-tabs" id="viewTabs" aria-label="Inventory views"></nav>
+        <div class="panel-actions">
+          <button class="ghost-button" id="clearFiltersButton" type="button">Clear Filters</button>
+        </div>
+      </div>
+
+      <div class="active-filter-row" id="activeFilterRow"></div>
+
+      <div class="collection-header">
+        <div>
+          <h2 id="resultsHeading">Inventory</h2>
+          <p id="resultsMeta"></p>
+        </div>
+        <div class="result-pills" id="resultPills"></div>
+      </div>
+
+      <div class="card-grid" id="catalogGrid"></div>
+      <div class="empty-state" id="emptyState"></div>
+    </section>
+  </div>
+
+  <div class="modal-overlay" id="inventoryModalOverlay" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <span class="modal-kicker">Inventory Editor</span>
+          <h2 id="inventoryModalTitle">Edit Inventory</h2>
+          <p id="inventoryModalSubtitle"></p>
+        </div>
+        <button class="icon-button" id="closeInventoryModalButton" type="button" aria-label="Close inventory modal">×</button>
+      </div>
+
+      <form id="inventoryForm" class="modal-form">
+        <input id="inventoryCatalogId" type="hidden">
+
+        <label class="toggle inline-toggle">
+          <input id="inventoryOwned" type="checkbox">
+          <span>Currently owned</span>
+        </label>
+
+        <div class="modal-grid">
+          <label class="field">
+            <span>Total rolls</span>
+            <input id="inventoryQty" type="number" min="0" step="1">
+          </label>
+
+          <label class="field">
+            <span>Open rolls</span>
+            <input id="inventoryOpenQty" type="number" min="0" step="1">
+          </label>
+
+          <label class="field">
+            <span>Remaining %</span>
+            <input id="inventoryRemainingPct" type="number" min="0" max="100" step="1">
+          </label>
+
+          <label class="field">
+            <span>Low-stock threshold %</span>
+            <input id="inventoryLowThreshold" type="number" min="0" max="100" step="1">
+          </label>
+        </div>
+
+        <label class="toggle inline-toggle">
+          <input id="inventoryWishlist" type="checkbox">
+          <span>Wishlist this catalog item</span>
+        </label>
+
+        <label class="field">
+          <span>Notes</span>
+          <textarea id="inventoryNotes" rows="4" placeholder="Refill, prototype spool, special use, preferred profile, or anything helpful."></textarea>
+        </label>
+
+        <div class="modal-actions">
+          <button class="ghost-button" id="deleteInventoryEntryButton" type="button">Clear Entry</button>
+          <button class="primary-button" type="submit">Save Inventory</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="usageModalOverlay" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <span class="modal-kicker">Usage Log</span>
+          <h2 id="usageModalTitle">Log Print Usage</h2>
+          <p id="usageModalSubtitle"></p>
+        </div>
+        <button class="icon-button" id="closeUsageModalButton" type="button" aria-label="Close usage modal">×</button>
+      </div>
+
+      <form id="usageForm" class="modal-form">
+        <input id="usageCatalogId" type="hidden">
+
+        <div class="modal-grid">
+          <label class="field span-2">
+            <span>Project</span>
+            <input id="usageProject" type="text" maxlength="120" placeholder="Gridfinity bins, jig bracket, enclosure clip">
+          </label>
+
+          <label class="field">
+            <span>Grams used</span>
+            <input id="usageGrams" type="number" min="1" step="1">
+          </label>
+
+          <label class="field">
+            <span>Date</span>
+            <input id="usageDate" type="date">
+          </label>
+        </div>
+
+        <div class="modal-actions">
+          <button class="ghost-button" id="cancelUsageButton" type="button">Cancel</button>
+          <button class="primary-button" type="submit">Add Usage Entry</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="resetModalOverlay" hidden>
+    <div class="modal-card modal-card--confirm">
+      <div class="modal-head">
+        <div>
+          <span class="modal-kicker">Reset Local Data</span>
+          <h2 id="resetModalTitle">Clear browser-saved changes?</h2>
+          <p id="resetModalSubtitle">
+            This removes localStorage edits for catalog, inventory, and usage, then reloads from JSON files or bundled seed data.
+          </p>
+        </div>
+        <button class="icon-button" id="closeResetModalButton" type="button" aria-label="Close reset confirmation">×</button>
+      </div>
+
+      <div class="confirm-copy">
+        <strong>Use this when you want a clean local reset.</strong>
+        <p>
+          Your editable JSON files are not deleted. This only clears the browser-saved layer so the app can rehydrate from its base data sources.
+        </p>
+      </div>
+
+      <div class="modal-actions">
+        <button class="ghost-button" id="cancelResetButton" type="button">Keep Local Changes</button>
+        <button class="danger-button" id="confirmResetButton" type="button">Reset Local Data</button>
+      </div>
+    </div>
+  </div>
+
+  <input id="importFileInput" type="file" accept=".json,application/json" multiple hidden>
+
+  <script src="./scripts/seed-catalog.js"></script>
+  <script src="./scripts/data-store.js"></script>
+  <script src="./scripts/filters.js"></script>
+  <script src="./scripts/render.js"></script>
+  <script src="./scripts/modals.js"></script>
+  <script src="./scripts/app.js"></script>
+</body>
+</html>

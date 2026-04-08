@@ -1,0 +1,4464 @@
+[
+  {
+    "id": "abs-azure",
+    "brand": "Bambu Lab",
+    "family": "abs",
+    "material": "ABS",
+    "color": "Azure",
+    "hex": "#489FDF",
+    "swatch": "#489FDF",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/abs-filament",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "abs-bambu-green",
+    "brand": "Bambu Lab",
+    "family": "abs",
+    "material": "ABS",
+    "color": "Bambu Green",
+    "hex": "#00AE42",
+    "swatch": "#00AE42",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/abs-filament",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "abs-black",
+    "brand": "Bambu Lab",
+    "family": "abs",
+    "material": "ABS",
+    "color": "Black",
+    "hex": "#000000",
+    "swatch": "#000000",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/abs-filament",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "abs-blue",
+    "brand": "Bambu Lab",
+    "family": "abs",
+    "material": "ABS",
+    "color": "Blue",
+    "hex": "#0A2CA5",
+    "swatch": "#0A2CA5",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/abs-filament",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "abs-navy-blue",
+    "brand": "Bambu Lab",
+    "family": "abs",
+    "material": "ABS",
+    "color": "Navy Blue",
+    "hex": "#0C2340",
+    "swatch": "#0C2340",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/abs-filament",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "abs-olive",
+    "brand": "Bambu Lab",
+    "family": "abs",
+    "material": "ABS",
+    "color": "Olive",
+    "hex": "#789D4A",
+    "swatch": "#789D4A",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/abs-filament",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "abs-orange",
+    "brand": "Bambu Lab",
+    "family": "abs",
+    "material": "ABS",
+    "color": "Orange",
+    "hex": "#FF6A13",
+    "swatch": "#FF6A13",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/abs-filament",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "abs-purple",
+    "brand": "Bambu Lab",
+    "family": "abs",
+    "material": "ABS",
+    "color": "Purple",
+    "hex": "#AF1685",
+    "swatch": "#AF1685",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/abs-filament",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "abs-red",
+    "brand": "Bambu Lab",
+    "family": "abs",
+    "material": "ABS",
+    "color": "Red",
+    "hex": "#D32941",
+    "swatch": "#D32941",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/abs-filament",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "abs-silver",
+    "brand": "Bambu Lab",
+    "family": "abs",
+    "material": "ABS",
+    "color": "Silver",
+    "hex": "#87909A",
+    "swatch": "#87909A",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/abs-filament",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "abs-tangerine-yellow",
+    "brand": "Bambu Lab",
+    "family": "abs",
+    "material": "ABS",
+    "color": "Tangerine Yellow",
+    "hex": "#FFC72C",
+    "swatch": "#FFC72C",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/abs-filament",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "abs-white",
+    "brand": "Bambu Lab",
+    "family": "abs",
+    "material": "ABS",
+    "color": "White",
+    "hex": "#FFFFFF",
+    "swatch": "#FFFFFF",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/abs-filament",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "abs-gf-black",
+    "brand": "Bambu Lab",
+    "family": "abs",
+    "material": "ABS-GF",
+    "color": "Black",
+    "hex": "#000000",
+    "swatch": "#000000",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/abs-gf",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "glass-fiber"
+    ]
+  },
+  {
+    "id": "abs-gf-blue",
+    "brand": "Bambu Lab",
+    "family": "abs",
+    "material": "ABS-GF",
+    "color": "Blue",
+    "hex": "#0C3B95",
+    "swatch": "#0C3B95",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/abs-gf",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "glass-fiber"
+    ]
+  },
+  {
+    "id": "abs-gf-gray",
+    "brand": "Bambu Lab",
+    "family": "abs",
+    "material": "ABS-GF",
+    "color": "Gray",
+    "hex": "#C6C6C6",
+    "swatch": "#C6C6C6",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/abs-gf",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "glass-fiber"
+    ]
+  },
+  {
+    "id": "abs-gf-green",
+    "brand": "Bambu Lab",
+    "family": "abs",
+    "material": "ABS-GF",
+    "color": "Green",
+    "hex": "#61BF36",
+    "swatch": "#61BF36",
+    "amsCompatible": true,
+    "active": false,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/abs-gf",
+    "reorderLabel": "",
+    "notes": "Official product page notes Green has been discontinued.",
+    "tags": [
+      "official-bambu-source",
+      "glass-fiber"
+    ]
+  },
+  {
+    "id": "abs-gf-orange",
+    "brand": "Bambu Lab",
+    "family": "abs",
+    "material": "ABS-GF",
+    "color": "Orange",
+    "hex": "#F48438",
+    "swatch": "#F48438",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/abs-gf",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "glass-fiber"
+    ]
+  },
+  {
+    "id": "abs-gf-red",
+    "brand": "Bambu Lab",
+    "family": "abs",
+    "material": "ABS-GF",
+    "color": "Red",
+    "hex": "#E83100",
+    "swatch": "#E83100",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/abs-gf",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "glass-fiber"
+    ]
+  },
+  {
+    "id": "abs-gf-white",
+    "brand": "Bambu Lab",
+    "family": "abs",
+    "material": "ABS-GF",
+    "color": "White",
+    "hex": "#FFFFFF",
+    "swatch": "#FFFFFF",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/abs-gf",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "glass-fiber"
+    ]
+  },
+  {
+    "id": "abs-gf-yellow",
+    "brand": "Bambu Lab",
+    "family": "abs",
+    "material": "ABS-GF",
+    "color": "Yellow",
+    "hex": "#FFE133",
+    "swatch": "#FFE133",
+    "amsCompatible": true,
+    "active": false,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/abs-gf",
+    "reorderLabel": "",
+    "notes": "Official product page notes Yellow has been discontinued.",
+    "tags": [
+      "official-bambu-source",
+      "glass-fiber"
+    ]
+  },
+  {
+    "id": "asa-black",
+    "brand": "Bambu Lab",
+    "family": "asa",
+    "material": "ASA",
+    "color": "Black",
+    "hex": "#000000",
+    "swatch": "#000000",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "45101",
+    "productUrl": "https://us.store.bambulab.com/products/asa-filament",
+    "reorderLabel": "Black (45101)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "asa-blue",
+    "brand": "Bambu Lab",
+    "family": "asa",
+    "material": "ASA",
+    "color": "Blue",
+    "hex": "#2140B4",
+    "swatch": "#2140B4",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "45600",
+    "productUrl": "https://us.store.bambulab.com/products/asa-filament",
+    "reorderLabel": "Blue (45600)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "asa-gray",
+    "brand": "Bambu Lab",
+    "family": "asa",
+    "material": "ASA",
+    "color": "Gray",
+    "hex": "#8A949E",
+    "swatch": "#8A949E",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "45102",
+    "productUrl": "https://us.store.bambulab.com/products/asa-filament",
+    "reorderLabel": "Gray (45102)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "asa-green",
+    "brand": "Bambu Lab",
+    "family": "asa",
+    "material": "ASA",
+    "color": "Green",
+    "hex": "#00A6A0",
+    "swatch": "#00A6A0",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "45500",
+    "productUrl": "https://us.store.bambulab.com/products/asa-filament",
+    "reorderLabel": "Green (45500)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "asa-red",
+    "brand": "Bambu Lab",
+    "family": "asa",
+    "material": "ASA",
+    "color": "Red",
+    "hex": "#E02928",
+    "swatch": "#E02928",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "45200",
+    "productUrl": "https://us.store.bambulab.com/products/asa-filament",
+    "reorderLabel": "Red (45200)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "asa-white",
+    "brand": "Bambu Lab",
+    "family": "asa",
+    "material": "ASA",
+    "color": "White",
+    "hex": "#FFFAF2",
+    "swatch": "#FFFAF2",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "45100",
+    "productUrl": "https://us.store.bambulab.com/products/asa-filament",
+    "reorderLabel": "White (45100)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "asa-cf-black",
+    "brand": "Bambu Lab",
+    "family": "asa",
+    "material": "ASA-CF",
+    "color": "Black",
+    "hex": "#1A1B1F",
+    "swatch": "linear-gradient(180deg, rgba(255,255,255,0.06), rgba(0,0,0,0.12)), repeating-linear-gradient(135deg, rgba(255,255,255,0.1) 0 2px, rgba(0,0,0,0.08) 2px 7px), linear-gradient(135deg, #7A7E86 0%, #1A1B1F 48%, #0A0C10 100%)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/asa-cf",
+    "reorderLabel": "",
+    "notes": "Current official product page is available, but the searchable official snippets reviewed did not expose a full live color table.",
+    "tags": [
+      "official-bambu-source",
+      "carbon-fiber",
+      "current-partial-verification"
+    ]
+  },
+  {
+    "id": "pa6-gf-black",
+    "brand": "Bambu Lab",
+    "family": "engineering",
+    "material": "PA6-GF",
+    "color": "Black",
+    "hex": "#000000",
+    "swatch": "#000000",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/pa6-gf",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "glass-fiber"
+    ]
+  },
+  {
+    "id": "pa6-gf-blue",
+    "brand": "Bambu Lab",
+    "family": "engineering",
+    "material": "PA6-GF",
+    "color": "Blue",
+    "hex": "#75AED8",
+    "swatch": "#75AED8",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/pa6-gf",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "glass-fiber"
+    ]
+  },
+  {
+    "id": "pa6-gf-brown",
+    "brand": "Bambu Lab",
+    "family": "engineering",
+    "material": "PA6-GF",
+    "color": "Brown",
+    "hex": "#5B492F",
+    "swatch": "#5B492F",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/pa6-gf",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "glass-fiber"
+    ]
+  },
+  {
+    "id": "pa6-gf-gray",
+    "brand": "Bambu Lab",
+    "family": "engineering",
+    "material": "PA6-GF",
+    "color": "Gray",
+    "hex": "#353533",
+    "swatch": "#353533",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/pa6-gf",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "glass-fiber"
+    ]
+  },
+  {
+    "id": "pa6-gf-lime",
+    "brand": "Bambu Lab",
+    "family": "engineering",
+    "material": "PA6-GF",
+    "color": "Lime",
+    "hex": "#C5ED48",
+    "swatch": "#C5ED48",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/pa6-gf",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "glass-fiber"
+    ]
+  },
+  {
+    "id": "pa6-gf-orange",
+    "brand": "Bambu Lab",
+    "family": "engineering",
+    "material": "PA6-GF",
+    "color": "Orange",
+    "hex": "#FF4800",
+    "swatch": "#FF4800",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/pa6-gf",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "glass-fiber"
+    ]
+  },
+  {
+    "id": "pa6-gf-white",
+    "brand": "Bambu Lab",
+    "family": "engineering",
+    "material": "PA6-GF",
+    "color": "White",
+    "hex": "#EAEAE4",
+    "swatch": "#EAEAE4",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/pa6-gf",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "glass-fiber"
+    ]
+  },
+  {
+    "id": "pa6-gf-yellow",
+    "brand": "Bambu Lab",
+    "family": "engineering",
+    "material": "PA6-GF",
+    "color": "Yellow",
+    "hex": "#FFCE00",
+    "swatch": "#FFCE00",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/pa6-gf",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "glass-fiber"
+    ]
+  },
+  {
+    "id": "paht-cf-black",
+    "brand": "Bambu Lab",
+    "family": "engineering",
+    "material": "PAHT-CF",
+    "color": "Black",
+    "hex": "#101318",
+    "swatch": "linear-gradient(180deg, rgba(255,255,255,0.06), rgba(0,0,0,0.12)), repeating-linear-gradient(135deg, rgba(255,255,255,0.1) 0 2px, rgba(0,0,0,0.08) 2px 7px), linear-gradient(135deg, #69707B 0%, #101318 48%, #07080B 100%)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/paht-cf",
+    "reorderLabel": "",
+    "notes": "Current official product page is available, but the searchable official snippets reviewed did not expose a full live color table.",
+    "tags": [
+      "official-bambu-source",
+      "carbon-fiber",
+      "current-partial-verification"
+    ]
+  },
+  {
+    "id": "petg-basic-black",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG Basic",
+    "color": "Black",
+    "hex": "#14161A",
+    "swatch": "#14161A",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "30105",
+    "productUrl": "https://us.store.bambulab.com/products/petg-basic",
+    "reorderLabel": "Black (30105)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "petg-basic-dark-brown",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG Basic",
+    "color": "Dark Brown",
+    "hex": "#6C4B32",
+    "swatch": "#6C4B32",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "30800",
+    "productUrl": "https://us.store.bambulab.com/products/petg-basic",
+    "reorderLabel": "Dark Brown (30800)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "petg-basic-gray",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG Basic",
+    "color": "Gray",
+    "hex": "#8E949A",
+    "swatch": "#8E949A",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "30107",
+    "productUrl": "https://us.store.bambulab.com/products/petg-basic",
+    "reorderLabel": "Gray (30107)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "petg-basic-red",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG Basic",
+    "color": "Red",
+    "hex": "#C53D3C",
+    "swatch": "#C53D3C",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "30201",
+    "productUrl": "https://us.store.bambulab.com/products/petg-basic",
+    "reorderLabel": "Red (30201)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "petg-basic-reflex-blue",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG Basic",
+    "color": "Reflex Blue",
+    "hex": "#2958BF",
+    "swatch": "#2958BF",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "30603",
+    "productUrl": "https://us.store.bambulab.com/products/petg-basic",
+    "reorderLabel": "Reflex Blue (30603)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "petg-basic-white",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG Basic",
+    "color": "White",
+    "hex": "#F6F6F1",
+    "swatch": "#F6F6F1",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "30106",
+    "productUrl": "https://us.store.bambulab.com/products/petg-basic",
+    "reorderLabel": "White (30106)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "petg-basic-yellow",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG Basic",
+    "color": "Yellow",
+    "hex": "#E0C53C",
+    "swatch": "#E0C53C",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "30402",
+    "productUrl": "https://us.store.bambulab.com/products/petg-basic",
+    "reorderLabel": "Yellow (30402)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "petg-hf-black",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG HF",
+    "color": "Black",
+    "hex": "#000000",
+    "swatch": "#000000",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "33102",
+    "productUrl": "https://us.store.bambulab.com/products/petg-hf",
+    "reorderLabel": "Black (33102)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "petg-hf-blue",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG HF",
+    "color": "Blue",
+    "hex": "#002E96",
+    "swatch": "#002E96",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "33600",
+    "productUrl": "https://us.store.bambulab.com/products/petg-hf",
+    "reorderLabel": "Blue (33600)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "petg-hf-cream",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG HF",
+    "color": "Cream",
+    "hex": "#F9DFB9",
+    "swatch": "#F9DFB9",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "33401",
+    "productUrl": "https://us.store.bambulab.com/products/petg-hf",
+    "reorderLabel": "Cream (33401)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "petg-hf-dark-gray",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG HF",
+    "color": "Dark Gray",
+    "hex": "#515151",
+    "swatch": "#515151",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "33103",
+    "productUrl": "https://us.store.bambulab.com/products/petg-hf",
+    "reorderLabel": "Dark Gray (33103)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "petg-hf-forest-green",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG HF",
+    "color": "Forest Green",
+    "hex": "#39541A",
+    "swatch": "#39541A",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "33502",
+    "productUrl": "https://us.store.bambulab.com/products/petg-hf",
+    "reorderLabel": "Forest Green (33502)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "petg-hf-gray",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG HF",
+    "color": "Gray",
+    "hex": "#ADB1B2",
+    "swatch": "#ADB1B2",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/petg-hf",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "petg-hf-green",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG HF",
+    "color": "Green",
+    "hex": "#00AE42",
+    "swatch": "#00AE42",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "33500",
+    "productUrl": "https://us.store.bambulab.com/products/petg-hf",
+    "reorderLabel": "Green (33500)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "petg-hf-lake-blue",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG HF",
+    "color": "Lake Blue",
+    "hex": "#1F79E5",
+    "swatch": "#1F79E5",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "33601",
+    "productUrl": "https://us.store.bambulab.com/products/petg-hf",
+    "reorderLabel": "Lake Blue (33601)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "petg-hf-lime-green",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG HF",
+    "color": "Lime Green",
+    "hex": "#6EE53C",
+    "swatch": "#6EE53C",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "33501",
+    "productUrl": "https://us.store.bambulab.com/products/petg-hf",
+    "reorderLabel": "Lime Green (33501)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "petg-hf-orange",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG HF",
+    "color": "Orange",
+    "hex": "#F75403",
+    "swatch": "#F75403",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "33300",
+    "productUrl": "https://us.store.bambulab.com/products/petg-hf",
+    "reorderLabel": "Orange (33300)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "petg-hf-peanut-brown",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG HF",
+    "color": "Peanut Brown",
+    "hex": "#875718",
+    "swatch": "#875718",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "33801",
+    "productUrl": "https://us.store.bambulab.com/products/petg-hf",
+    "reorderLabel": "Peanut Brown (33801)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "petg-hf-red",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG HF",
+    "color": "Red",
+    "hex": "#EB3A3A",
+    "swatch": "#EB3A3A",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/petg-hf",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "petg-hf-white",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG HF",
+    "color": "White",
+    "hex": "#FFFFFF",
+    "swatch": "#FFFFFF",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/petg-hf",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "petg-hf-yellow",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG HF",
+    "color": "Yellow",
+    "hex": "#FFD00B",
+    "swatch": "#FFD00B",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/petg-hf",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "petg-translucent-brown",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG Translucent",
+    "color": "Brown",
+    "hex": "#C9A381",
+    "swatch": "linear-gradient(135deg, rgba(255,255,255,0.22), #C9A381)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/petg-translucent",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "translucent"
+    ]
+  },
+  {
+    "id": "petg-translucent-gray",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG Translucent",
+    "color": "Gray",
+    "hex": "#8E8E8E",
+    "swatch": "linear-gradient(135deg, rgba(255,255,255,0.22), #8E8E8E)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/petg-translucent",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "translucent"
+    ]
+  },
+  {
+    "id": "petg-translucent-light-blue",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG Translucent",
+    "color": "Light Blue",
+    "hex": "#61B0FF",
+    "swatch": "linear-gradient(135deg, rgba(255,255,255,0.22), #61B0FF)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/petg-translucent",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "translucent"
+    ]
+  },
+  {
+    "id": "petg-translucent-olive",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG Translucent",
+    "color": "Olive",
+    "hex": "#748C45",
+    "swatch": "linear-gradient(135deg, rgba(255,255,255,0.22), #748C45)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/petg-translucent",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "translucent"
+    ]
+  },
+  {
+    "id": "petg-translucent-orange",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG Translucent",
+    "color": "Orange",
+    "hex": "#FF911A",
+    "swatch": "linear-gradient(135deg, rgba(255,255,255,0.22), #FF911A)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/petg-translucent",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "translucent"
+    ]
+  },
+  {
+    "id": "petg-translucent-pink",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG Translucent",
+    "color": "Pink",
+    "hex": "#F9C1BD",
+    "swatch": "linear-gradient(135deg, rgba(255,255,255,0.22), #F9C1BD)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/petg-translucent",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "translucent"
+    ]
+  },
+  {
+    "id": "petg-translucent-purple",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG Translucent",
+    "color": "Purple",
+    "hex": "#D6ABFF",
+    "swatch": "linear-gradient(135deg, rgba(255,255,255,0.22), #D6ABFF)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/petg-translucent",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "translucent"
+    ]
+  },
+  {
+    "id": "petg-translucent-teal",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG Translucent",
+    "color": "Teal",
+    "hex": "#77EDD7",
+    "swatch": "linear-gradient(135deg, rgba(255,255,255,0.22), #77EDD7)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/petg-translucent",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "translucent"
+    ]
+  },
+  {
+    "id": "petg-cf-black",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG-CF",
+    "color": "Black",
+    "hex": "#000000",
+    "swatch": "linear-gradient(180deg, rgba(255,255,255,0.06), rgba(0,0,0,0.12)), repeating-linear-gradient(135deg, rgba(255,255,255,0.1) 0 2px, rgba(0,0,0,0.08) 2px 7px), linear-gradient(135deg, #70757D 0%, #000000 48%, #050607 100%)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "31100",
+    "productUrl": "https://us.store.bambulab.com/products/petg-cf",
+    "reorderLabel": "Black (31100)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "carbon-fiber"
+    ]
+  },
+  {
+    "id": "petg-cf-brick-red",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG-CF",
+    "color": "Brick Red",
+    "hex": "#9F332A",
+    "swatch": "linear-gradient(180deg, rgba(255,255,255,0.06), rgba(0,0,0,0.12)), repeating-linear-gradient(135deg, rgba(255,255,255,0.1) 0 2px, rgba(0,0,0,0.08) 2px 7px), linear-gradient(135deg, #CA867E 0%, #9F332A 48%, #381917 100%)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "31200",
+    "productUrl": "https://us.store.bambulab.com/products/petg-cf",
+    "reorderLabel": "Brick Red (31200)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "carbon-fiber"
+    ]
+  },
+  {
+    "id": "petg-cf-indigo-blue",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG-CF",
+    "color": "Indigo Blue",
+    "hex": "#324585",
+    "swatch": "linear-gradient(180deg, rgba(255,255,255,0.06), rgba(0,0,0,0.12)), repeating-linear-gradient(135deg, rgba(255,255,255,0.1) 0 2px, rgba(0,0,0,0.08) 2px 7px), linear-gradient(135deg, #8C9DCB 0%, #324585 48%, #1A203A 100%)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "31600",
+    "productUrl": "https://us.store.bambulab.com/products/petg-cf",
+    "reorderLabel": "Indigo Blue (31600)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "carbon-fiber"
+    ]
+  },
+  {
+    "id": "petg-cf-malachite-green",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG-CF",
+    "color": "Malachite Green",
+    "hex": "#16B08E",
+    "swatch": "linear-gradient(180deg, rgba(255,255,255,0.06), rgba(0,0,0,0.12)), repeating-linear-gradient(135deg, rgba(255,255,255,0.1) 0 2px, rgba(0,0,0,0.08) 2px 7px), linear-gradient(135deg, #88D8C6 0%, #16B08E 48%, #153B35 100%)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "31500",
+    "productUrl": "https://us.store.bambulab.com/products/petg-cf",
+    "reorderLabel": "Malachite Green (31500)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "carbon-fiber"
+    ]
+  },
+  {
+    "id": "petg-cf-titan-gray",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG-CF",
+    "color": "Titan Gray",
+    "hex": "#565656",
+    "swatch": "linear-gradient(180deg, rgba(255,255,255,0.06), rgba(0,0,0,0.12)), repeating-linear-gradient(135deg, rgba(255,255,255,0.1) 0 2px, rgba(0,0,0,0.08) 2px 7px), linear-gradient(135deg, #A3A3A3 0%, #565656 48%, #1D1D1D 100%)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "31101",
+    "productUrl": "https://us.store.bambulab.com/products/petg-cf",
+    "reorderLabel": "Titan Gray (31101)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "carbon-fiber"
+    ]
+  },
+  {
+    "id": "petg-cf-violet-purple",
+    "brand": "Bambu Lab",
+    "family": "petg",
+    "material": "PETG-CF",
+    "color": "Violet Purple",
+    "hex": "#583061",
+    "swatch": "linear-gradient(180deg, rgba(255,255,255,0.06), rgba(0,0,0,0.12)), repeating-linear-gradient(135deg, rgba(255,255,255,0.1) 0 2px, rgba(0,0,0,0.08) 2px 7px), linear-gradient(135deg, #B093B6 0%, #583061 48%, #231626 100%)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "31700",
+    "productUrl": "https://us.store.bambulab.com/products/petg-cf",
+    "reorderLabel": "Violet Purple (31700)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "carbon-fiber"
+    ]
+  },
+  {
+    "id": "pla-basic-bambu-green",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic",
+    "color": "Bambu Green",
+    "hex": "#00AE42",
+    "swatch": "#00AE42",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10501",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-filament",
+    "reorderLabel": "Bambu Green (10501)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-basic-beige",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic",
+    "color": "Beige",
+    "hex": "#D6C6B1",
+    "swatch": "#D6C6B1",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10201",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-filament",
+    "reorderLabel": "Beige (10201)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-basic-black",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic",
+    "color": "Black",
+    "hex": "#111317",
+    "swatch": "#111317",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10101",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-filament",
+    "reorderLabel": "Black (10101)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-basic-blue",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic",
+    "color": "Blue",
+    "hex": "#2E6EEB",
+    "swatch": "#2E6EEB",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10601",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-filament",
+    "reorderLabel": "Blue (10601)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-basic-blue-grey",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic",
+    "color": "Blue Grey",
+    "hex": "#7A8CA5",
+    "swatch": "#7A8CA5",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10602",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-filament",
+    "reorderLabel": "Blue Grey (10602)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-basic-bright-green",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic",
+    "color": "Bright Green",
+    "hex": "#42D56B",
+    "swatch": "#42D56B",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10503",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-filament",
+    "reorderLabel": "Bright Green (10503)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-basic-bronze",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic",
+    "color": "Bronze",
+    "hex": "#91724F",
+    "swatch": "#91724F",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10801",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-filament",
+    "reorderLabel": "Bronze (10801)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-basic-brown",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic",
+    "color": "Brown",
+    "hex": "#8A6248",
+    "swatch": "#8A6248",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10800",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-filament",
+    "reorderLabel": "Brown (10800)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-basic-cobalt-blue",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic",
+    "color": "Cobalt Blue",
+    "hex": "#2358A5",
+    "swatch": "#2358A5",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10604",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-filament",
+    "reorderLabel": "Cobalt Blue (10604)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-basic-cocoa-brown",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic",
+    "color": "Cocoa Brown",
+    "hex": "#6E4A34",
+    "swatch": "#6E4A34",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10802",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-filament",
+    "reorderLabel": "Cocoa Brown (10802)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-basic-cyan",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic",
+    "color": "Cyan",
+    "hex": "#0086D6",
+    "swatch": "#0086D6",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10603",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-filament",
+    "reorderLabel": "Cyan (10603)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-basic-dark-gray",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic",
+    "color": "Dark Gray",
+    "hex": "#5D6168",
+    "swatch": "#5D6168",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10105",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-filament",
+    "reorderLabel": "Dark Gray (10105)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-basic-gold",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic",
+    "color": "Gold",
+    "hex": "#C9A33A",
+    "swatch": "#C9A33A",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10401",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-filament",
+    "reorderLabel": "Gold (10401)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-basic-gradient-arctic-whisper",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic Gradient",
+    "color": "Arctic Whisper",
+    "hex": "#9CDBD9;#FFFFFF",
+    "swatch": "linear-gradient(135deg, #9CDBD9, #FFFFFF)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10900",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-gradient",
+    "reorderLabel": "Arctic Whisper (10900)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "gradient"
+    ]
+  },
+  {
+    "id": "pla-basic-gradient-blueberry-bubblegum",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic Gradient",
+    "color": "Blueberry Bubblegum",
+    "hex": "#6FCAEF;#8573DD",
+    "swatch": "linear-gradient(135deg, #6FCAEF, #8573DD)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10905",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-gradient",
+    "reorderLabel": "Blueberry Bubblegum (10905)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "gradient"
+    ]
+  },
+  {
+    "id": "pla-basic-gradient-cotton-candy-cloud",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic Gradient",
+    "color": "Cotton Candy Cloud",
+    "hex": "#E7C1D5;#8EC9E9",
+    "swatch": "linear-gradient(135deg, #E7C1D5, #8EC9E9)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10907",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-gradient",
+    "reorderLabel": "Cotton Candy Cloud (10907)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "gradient"
+    ]
+  },
+  {
+    "id": "pla-basic-gradient-dusk-glare",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic Gradient",
+    "color": "Dusk Glare",
+    "hex": "#ED9558;#CE4406",
+    "swatch": "linear-gradient(135deg, #ED9558, #CE4406)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10906",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-gradient",
+    "reorderLabel": "Dusk Glare (10906)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "gradient"
+    ]
+  },
+  {
+    "id": "pla-basic-gradient-mint-lime",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic Gradient",
+    "color": "Mint Lime",
+    "hex": "#B6FF43;#4EC939",
+    "swatch": "linear-gradient(135deg, #B6FF43, #4EC939)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10904",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-gradient",
+    "reorderLabel": "Mint Lime (10904)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "gradient"
+    ]
+  },
+  {
+    "id": "pla-basic-gradient-ocean-to-meadow",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic Gradient",
+    "color": "Ocean to Meadow",
+    "hex": "#307FE2;#54FF9B",
+    "swatch": "linear-gradient(135deg, #307FE2, #54FF9B)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10902",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-gradient",
+    "reorderLabel": "Ocean to Meadow (10902)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "gradient"
+    ]
+  },
+  {
+    "id": "pla-basic-gradient-pink-citrus",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic Gradient",
+    "color": "Pink Citrus",
+    "hex": "#F78F77;#E4505A",
+    "swatch": "linear-gradient(135deg, #F78F77, #E4505A)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10903",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-gradient",
+    "reorderLabel": "Pink Citrus (10903)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "gradient"
+    ]
+  },
+  {
+    "id": "pla-basic-gradient-solar-breeze",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic Gradient",
+    "color": "Solar Breeze",
+    "hex": "#E94B3C;#FFFFFF",
+    "swatch": "linear-gradient(135deg, #E94B3C, #FFFFFF)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10901",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-gradient",
+    "reorderLabel": "Solar Breeze (10901)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "gradient"
+    ]
+  },
+  {
+    "id": "pla-basic-gray",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic",
+    "color": "Gray",
+    "hex": "#8B929E",
+    "swatch": "#8B929E",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10103",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-filament",
+    "reorderLabel": "Gray (10103)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-basic-green",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic",
+    "color": "Green",
+    "hex": "#2E8A57",
+    "swatch": "#2E8A57",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-filament",
+    "reorderLabel": "",
+    "notes": "Kept as a continuity entry for owned inventory. The current official PLA Basic page exposed Bambu Green and Mistletoe Green, but not a plain Green listing in this pass.",
+    "tags": [
+      "continuity-entry",
+      "current-partial-verification"
+    ]
+  },
+  {
+    "id": "pla-basic-hot-pink",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic",
+    "color": "Hot Pink",
+    "hex": "#E96A93",
+    "swatch": "#E96A93",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10204",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-filament",
+    "reorderLabel": "Hot Pink (10204)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-basic-indigo-purple",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic",
+    "color": "Indigo Purple",
+    "hex": "#55458C",
+    "swatch": "#55458C",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10701",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-filament",
+    "reorderLabel": "Indigo Purple (10701)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-basic-jade-white",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic",
+    "color": "Jade White",
+    "hex": "#F1F4F1",
+    "swatch": "#F1F4F1",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10100",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-filament",
+    "reorderLabel": "Jade White (10100)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-basic-light-gray",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic",
+    "color": "Light Gray",
+    "hex": "#C7CCD3",
+    "swatch": "#C7CCD3",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10104",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-filament",
+    "reorderLabel": "Light Gray (10104)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-basic-magenta",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic",
+    "color": "Magenta",
+    "hex": "#EC008C",
+    "swatch": "#EC008C",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10202",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-filament",
+    "reorderLabel": "Magenta (10202)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-basic-maroon-red",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic",
+    "color": "Maroon Red",
+    "hex": "#7E2837",
+    "swatch": "#7E2837",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10205",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-filament",
+    "reorderLabel": "Maroon Red (10205)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-basic-mistletoe-green",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic",
+    "color": "Mistletoe Green",
+    "hex": "#357151",
+    "swatch": "#357151",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10502",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-filament",
+    "reorderLabel": "Mistletoe Green (10502)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-basic-orange",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic",
+    "color": "Orange",
+    "hex": "#E97222",
+    "swatch": "#E97222",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10300",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-filament",
+    "reorderLabel": "Orange (10300)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-basic-pink",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic",
+    "color": "Pink",
+    "hex": "#F3B7C3",
+    "swatch": "#F3B7C3",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10203",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-filament",
+    "reorderLabel": "Pink (10203)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-basic-pumpkin-orange",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic",
+    "color": "Pumpkin Orange",
+    "hex": "#D7661E",
+    "swatch": "#D7661E",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10301",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-filament",
+    "reorderLabel": "Pumpkin Orange (10301)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-basic-purple",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic",
+    "color": "Purple",
+    "hex": "#7C58B0",
+    "swatch": "#7C58B0",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10700",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-filament",
+    "reorderLabel": "Purple (10700)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-basic-red",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic",
+    "color": "Red",
+    "hex": "#CB343C",
+    "swatch": "#CB343C",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10200",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-filament",
+    "reorderLabel": "Red (10200)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-basic-silver",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic",
+    "color": "Silver",
+    "hex": "#B7BCC3",
+    "swatch": "#B7BCC3",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10102",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-filament",
+    "reorderLabel": "Silver (10102)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-basic-sunflower-yellow",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic",
+    "color": "Sunflower Yellow",
+    "hex": "#F5C532",
+    "swatch": "#F5C532",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10402",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-filament",
+    "reorderLabel": "Sunflower Yellow (10402)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-basic-turquoise",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic",
+    "color": "Turquoise",
+    "hex": "#2FB7B1",
+    "swatch": "#2FB7B1",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10605",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-filament",
+    "reorderLabel": "Turquoise (10605)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-basic-white",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic",
+    "color": "White",
+    "hex": "#FFFFFF",
+    "swatch": "#FFFFFF",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-filament",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-basic-yellow",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Basic",
+    "color": "Yellow",
+    "hex": "#F4EE2A",
+    "swatch": "#F4EE2A",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "10400",
+    "productUrl": "https://us.store.bambulab.com/products/pla-basic-filament",
+    "reorderLabel": "Yellow (10400)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-galaxy-brown",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Galaxy",
+    "color": "Brown",
+    "hex": "#684A43",
+    "swatch": "#684A43",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13203",
+    "productUrl": "https://us.store.bambulab.com/products/pla-galaxy",
+    "reorderLabel": "Brown (13203)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "shimmer"
+    ]
+  },
+  {
+    "id": "pla-galaxy-green",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Galaxy",
+    "color": "Green",
+    "hex": "#3B665E",
+    "swatch": "#3B665E",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13503",
+    "productUrl": "https://us.store.bambulab.com/products/pla-galaxy",
+    "reorderLabel": "Green (13503)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "shimmer"
+    ]
+  },
+  {
+    "id": "pla-galaxy-nebulae",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Galaxy",
+    "color": "Nebulae",
+    "hex": "#424379",
+    "swatch": "#424379",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13504",
+    "productUrl": "https://us.store.bambulab.com/products/pla-galaxy",
+    "reorderLabel": "Nebulae (13504)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "shimmer"
+    ]
+  },
+  {
+    "id": "pla-galaxy-purple",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Galaxy",
+    "color": "Purple",
+    "hex": "#594177",
+    "swatch": "#594177",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13602",
+    "productUrl": "https://us.store.bambulab.com/products/pla-galaxy",
+    "reorderLabel": "Purple (13602)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "shimmer"
+    ]
+  },
+  {
+    "id": "pla-glow-blue",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Glow",
+    "color": "Glow Blue",
+    "hex": "#7AC0E9",
+    "swatch": "#7AC0E9",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "15600",
+    "productUrl": "https://us.store.bambulab.com/products/pla-glow",
+    "reorderLabel": "Glow Blue (15600)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "glow",
+      "daytime-hex"
+    ]
+  },
+  {
+    "id": "pla-glow-green",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Glow",
+    "color": "Glow Green",
+    "hex": "#A1FFAC",
+    "swatch": "#A1FFAC",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "15500",
+    "productUrl": "https://us.store.bambulab.com/products/pla-glow",
+    "reorderLabel": "Glow Green (15500)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "glow",
+      "daytime-hex"
+    ]
+  },
+  {
+    "id": "pla-glow-orange",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Glow",
+    "color": "Glow Orange",
+    "hex": "#FF9D5B",
+    "swatch": "#FF9D5B",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "15300",
+    "productUrl": "https://us.store.bambulab.com/products/pla-glow",
+    "reorderLabel": "Glow Orange (15300)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "glow",
+      "daytime-hex"
+    ]
+  },
+  {
+    "id": "pla-glow-pink",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Glow",
+    "color": "Glow Pink",
+    "hex": "#F17B8F",
+    "swatch": "#F17B8F",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "15200",
+    "productUrl": "https://us.store.bambulab.com/products/pla-glow",
+    "reorderLabel": "Glow Pink (15200)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "glow",
+      "daytime-hex"
+    ]
+  },
+  {
+    "id": "pla-glow-yellow",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Glow",
+    "color": "Glow Yellow",
+    "hex": "#F8FF80",
+    "swatch": "#F8FF80",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "15400",
+    "productUrl": "https://us.store.bambulab.com/products/pla-glow",
+    "reorderLabel": "Glow Yellow (15400)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "glow",
+      "daytime-hex"
+    ]
+  },
+  {
+    "id": "pla-marble-red-granite",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Marble",
+    "color": "Red Granite",
+    "hex": "#AD4E38",
+    "swatch": "#AD4E38",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13201",
+    "productUrl": "https://us.store.bambulab.com/products/pla-marble",
+    "reorderLabel": "Red Granite (13201)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-marble-white-marble",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Marble",
+    "color": "White Marble",
+    "hex": "#F7F3F0",
+    "swatch": "#F7F3F0",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13103",
+    "productUrl": "https://us.store.bambulab.com/products/pla-marble",
+    "reorderLabel": "White Marble (13103)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-matte-apple-green",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Matte",
+    "color": "Apple Green",
+    "hex": "#89B85C",
+    "swatch": "#89B85C",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "11502",
+    "productUrl": "https://us.store.bambulab.com/products/pla-matte",
+    "reorderLabel": "Apple Green (11502)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-matte-ash-gray",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Matte",
+    "color": "Ash Gray",
+    "hex": "#9DA1A6",
+    "swatch": "#9DA1A6",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "11102",
+    "productUrl": "https://us.store.bambulab.com/products/pla-matte",
+    "reorderLabel": "Ash Gray (11102)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-matte-bone-white",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Matte",
+    "color": "Bone White",
+    "hex": "#E7E0D6",
+    "swatch": "#E7E0D6",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "11103",
+    "productUrl": "https://us.store.bambulab.com/products/pla-matte",
+    "reorderLabel": "Bone White (11103)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-matte-caramel",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Matte",
+    "color": "Caramel",
+    "hex": "#9B623B",
+    "swatch": "#9B623B",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "11803",
+    "productUrl": "https://us.store.bambulab.com/products/pla-matte",
+    "reorderLabel": "Caramel (11803)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-matte-charcoal-black",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Matte",
+    "color": "Charcoal",
+    "hex": "#25272B",
+    "swatch": "#25272B",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "11101",
+    "productUrl": "https://us.store.bambulab.com/products/pla-matte",
+    "reorderLabel": "Charcoal (11101)",
+    "notes": "Catalog ID preserved for inventory continuity; current official product data exposes this color as Charcoal.",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-matte-dark-blue",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Matte",
+    "color": "Dark Blue",
+    "hex": "#1D3E7A",
+    "swatch": "#1D3E7A",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "11602",
+    "productUrl": "https://us.store.bambulab.com/products/pla-matte",
+    "reorderLabel": "Dark Blue (11602)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-matte-dark-brown",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Matte",
+    "color": "Dark Brown",
+    "hex": "#5B4637",
+    "swatch": "#5B4637",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "11801",
+    "productUrl": "https://us.store.bambulab.com/products/pla-matte",
+    "reorderLabel": "Dark Brown (11801)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-matte-dark-chocolate",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Matte",
+    "color": "Dark Chocolate",
+    "hex": "#4B342B",
+    "swatch": "#4B342B",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "11802",
+    "productUrl": "https://us.store.bambulab.com/products/pla-matte",
+    "reorderLabel": "Dark Chocolate (11802)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-matte-dark-green",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Matte",
+    "color": "Dark Green",
+    "hex": "#3C5A42",
+    "swatch": "#3C5A42",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "11501",
+    "productUrl": "https://us.store.bambulab.com/products/pla-matte",
+    "reorderLabel": "Dark Green (11501)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-matte-dark-red",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Matte",
+    "color": "Dark Red",
+    "hex": "#7B2E33",
+    "swatch": "#7B2E33",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "11202",
+    "productUrl": "https://us.store.bambulab.com/products/pla-matte",
+    "reorderLabel": "Dark Red (11202)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-matte-desert-tan",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Matte",
+    "color": "Desert Tan",
+    "hex": "#B28A63",
+    "swatch": "#B28A63",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "11401",
+    "productUrl": "https://us.store.bambulab.com/products/pla-matte",
+    "reorderLabel": "Desert Tan (11401)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-matte-grass-green",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Matte",
+    "color": "Grass Green",
+    "hex": "#5FA04A",
+    "swatch": "#5FA04A",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "11500",
+    "productUrl": "https://us.store.bambulab.com/products/pla-matte",
+    "reorderLabel": "Grass Green (11500)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-matte-ice-blue",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Matte",
+    "color": "Ice Blue",
+    "hex": "#B7D8EA",
+    "swatch": "#B7D8EA",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "11601",
+    "productUrl": "https://us.store.bambulab.com/products/pla-matte",
+    "reorderLabel": "Ice Blue (11601)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-matte-ivory-white",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Matte",
+    "color": "Ivory White",
+    "hex": "#F5F2E8",
+    "swatch": "#F5F2E8",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "11100",
+    "productUrl": "https://us.store.bambulab.com/products/pla-matte",
+    "reorderLabel": "Ivory White (11100)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-matte-latte-brown",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Matte",
+    "color": "Latte Brown",
+    "hex": "#A17C62",
+    "swatch": "#A17C62",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "11800",
+    "productUrl": "https://us.store.bambulab.com/products/pla-matte",
+    "reorderLabel": "Latte Brown (11800)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-matte-lemon-yellow",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Matte",
+    "color": "Lemon Yellow",
+    "hex": "#F2D24A",
+    "swatch": "#F2D24A",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "11400",
+    "productUrl": "https://us.store.bambulab.com/products/pla-matte",
+    "reorderLabel": "Lemon Yellow (11400)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-matte-lilac-purple",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Matte",
+    "color": "Lilac Purple",
+    "hex": "#A796D9",
+    "swatch": "#A796D9",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "11700",
+    "productUrl": "https://us.store.bambulab.com/products/pla-matte",
+    "reorderLabel": "Lilac Purple (11700)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-matte-mandarin-orange",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Matte",
+    "color": "Mandarin Orange",
+    "hex": "#E67B2C",
+    "swatch": "#E67B2C",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "11300",
+    "productUrl": "https://us.store.bambulab.com/products/pla-matte",
+    "reorderLabel": "Mandarin Orange (11300)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-matte-marine-blue",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Matte",
+    "color": "Marine Blue",
+    "hex": "#325C9A",
+    "swatch": "#325C9A",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "11600",
+    "productUrl": "https://us.store.bambulab.com/products/pla-matte",
+    "reorderLabel": "Marine Blue (11600)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-matte-nardo-gray",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Matte",
+    "color": "Nardo Gray",
+    "hex": "#8A8E96",
+    "swatch": "#8A8E96",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "11104",
+    "productUrl": "https://us.store.bambulab.com/products/pla-matte",
+    "reorderLabel": "Nardo Gray (11104)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-matte-plum",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Matte",
+    "color": "Plum",
+    "hex": "#7A506B",
+    "swatch": "#7A506B",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "11204",
+    "productUrl": "https://us.store.bambulab.com/products/pla-matte",
+    "reorderLabel": "Plum (11204)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-matte-sakura-pink",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Matte",
+    "color": "Sakura Pink",
+    "hex": "#E7B6C6",
+    "swatch": "#E7B6C6",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "11201",
+    "productUrl": "https://us.store.bambulab.com/products/pla-matte",
+    "reorderLabel": "Sakura Pink (11201)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-matte-scarlett-red",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Matte",
+    "color": "Scarlet Red",
+    "hex": "#B23035",
+    "swatch": "#B23035",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "11200",
+    "productUrl": "https://us.store.bambulab.com/products/pla-matte",
+    "reorderLabel": "Scarlet Red (11200)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-matte-sky-blue",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Matte",
+    "color": "Sky Blue",
+    "hex": "#7CB4E5",
+    "swatch": "#7CB4E5",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "11603",
+    "productUrl": "https://us.store.bambulab.com/products/pla-matte",
+    "reorderLabel": "Sky Blue (11603)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-matte-terracotta",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Matte",
+    "color": "Terracotta",
+    "hex": "#B66951",
+    "swatch": "#B66951",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "11203",
+    "productUrl": "https://us.store.bambulab.com/products/pla-matte",
+    "reorderLabel": "Terracotta (11203)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-metal-cobalt-blue-metallic",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Metal",
+    "color": "Cobalt Blue Metallic",
+    "hex": "#39699E",
+    "swatch": "linear-gradient(135deg, #A8BEDC 0%, #39699E 48%, #1F3F64 100%)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13600",
+    "productUrl": "https://us.store.bambulab.com/products/pla-metal",
+    "reorderLabel": "Cobalt Blue Metallic (13600)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "metallic"
+    ]
+  },
+  {
+    "id": "pla-metal-copper-brown-metallic",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Metal",
+    "color": "Copper Brown Metallic",
+    "hex": "#AA6443",
+    "swatch": "linear-gradient(135deg, #DFA887 0%, #AA6443 48%, #6E3F29 100%)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13800",
+    "productUrl": "https://us.store.bambulab.com/products/pla-metal",
+    "reorderLabel": "Copper Brown Metallic (13800)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "metallic"
+    ]
+  },
+  {
+    "id": "pla-metal-iridium-gold-metallic",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Metal",
+    "color": "Iridium Gold Metallic",
+    "hex": "#B39B84",
+    "swatch": "linear-gradient(135deg, #E0D3B9 0%, #B39B84 48%, #766557 100%)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13400",
+    "productUrl": "https://us.store.bambulab.com/products/pla-metal",
+    "reorderLabel": "Iridium Gold Metallic (13400)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "metallic"
+    ]
+  },
+  {
+    "id": "pla-metal-iron-gray-metallic",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Metal",
+    "color": "Iron Gray Metallic",
+    "hex": "#43403D",
+    "swatch": "linear-gradient(135deg, #A7A39E 0%, #43403D 48%, #282623 100%)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13100",
+    "productUrl": "https://us.store.bambulab.com/products/pla-metal",
+    "reorderLabel": "Iron Gray Metallic (13100)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "metallic"
+    ]
+  },
+  {
+    "id": "pla-metal-oxide-green-metallic",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Metal",
+    "color": "Oxide Green Metallic",
+    "hex": "#1D7C6A",
+    "swatch": "linear-gradient(135deg, #8FC6BA 0%, #1D7C6A 48%, #0E4A40 100%)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13500",
+    "productUrl": "https://us.store.bambulab.com/products/pla-metal",
+    "reorderLabel": "Oxide Green Metallic (13500)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "metallic"
+    ]
+  },
+  {
+    "id": "pla-silk-multi-color-aurora-purple",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Silk Multi Color",
+    "color": "Aurora Purple",
+    "hex": "#6F4BC8;#E982E9",
+    "swatch": "linear-gradient(135deg, #6F4BC8, #E982E9)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13909",
+    "productUrl": "https://us.store.bambulab.com/products/pla-silk-multi-color",
+    "reorderLabel": "Aurora Purple (13909)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "gradient",
+      "silk-multi-color"
+    ]
+  },
+  {
+    "id": "pla-silk-multi-color-blue-hawaii",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Silk Multi Color",
+    "color": "Blue Hawaii",
+    "hex": "#5BD0F4;#1A56C7",
+    "swatch": "linear-gradient(135deg, #5BD0F4, #1A56C7)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13904",
+    "productUrl": "https://us.store.bambulab.com/products/pla-silk-multi-color",
+    "reorderLabel": "Blue Hawaii (13904)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "gradient",
+      "silk-multi-color"
+    ]
+  },
+  {
+    "id": "pla-silk-multi-color-dawn-radiance",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Silk Multi Color",
+    "color": "Dawn Radiance",
+    "hex": "#F4A36A;#F7D789",
+    "swatch": "linear-gradient(135deg, #F4A36A, #F7D789)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13912",
+    "productUrl": "https://us.store.bambulab.com/products/pla-silk-multi-color",
+    "reorderLabel": "Dawn Radiance (13912)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "gradient",
+      "silk-multi-color"
+    ]
+  },
+  {
+    "id": "pla-silk-multi-color-gilded-rose",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Silk Multi Color",
+    "color": "Gilded Rose",
+    "hex": "#E7B7B2;#C79B52",
+    "swatch": "linear-gradient(135deg, #E7B7B2, #C79B52)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13901",
+    "productUrl": "https://us.store.bambulab.com/products/pla-silk-multi-color",
+    "reorderLabel": "Gilded Rose (13901)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "gradient",
+      "silk-multi-color"
+    ]
+  },
+  {
+    "id": "pla-silk-multi-color-midnight-blaze",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Silk Multi Color",
+    "color": "Midnight Blaze",
+    "hex": "#1C2549;#CE4F33",
+    "swatch": "linear-gradient(135deg, #1C2549, #CE4F33)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13902",
+    "productUrl": "https://us.store.bambulab.com/products/pla-silk-multi-color",
+    "reorderLabel": "Midnight Blaze (13902)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "gradient",
+      "silk-multi-color"
+    ]
+  },
+  {
+    "id": "pla-silk-multi-color-mystic-magenta",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Silk Multi Color",
+    "color": "Mystic Magenta",
+    "hex": "#5E2E8E;#EC4FAF",
+    "swatch": "linear-gradient(135deg, #5E2E8E, #EC4FAF)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13913",
+    "productUrl": "https://us.store.bambulab.com/products/pla-silk-multi-color",
+    "reorderLabel": "Mystic Magenta (13913)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "gradient",
+      "silk-multi-color"
+    ]
+  },
+  {
+    "id": "pla-silk-multi-color-neon-city",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Silk Multi Color",
+    "color": "Neon City",
+    "hex": "#02C39A;#7E5BFF",
+    "swatch": "linear-gradient(135deg, #02C39A, #7E5BFF)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13903",
+    "productUrl": "https://us.store.bambulab.com/products/pla-silk-multi-color",
+    "reorderLabel": "Neon City (13903)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "gradient",
+      "silk-multi-color"
+    ]
+  },
+  {
+    "id": "pla-silk-multi-color-phantom-blue",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Silk Multi Color",
+    "color": "Phantom Blue",
+    "hex": "#9AD4FF;#6C62D8",
+    "swatch": "linear-gradient(135deg, #9AD4FF, #6C62D8)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13916",
+    "productUrl": "https://us.store.bambulab.com/products/pla-silk-multi-color",
+    "reorderLabel": "Phantom Blue (13916)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "gradient",
+      "silk-multi-color"
+    ]
+  },
+  {
+    "id": "pla-silk-multi-color-south-beach",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Silk Multi Color",
+    "color": "South Beach",
+    "hex": "#F8A3B6;#4FC8D8",
+    "swatch": "linear-gradient(135deg, #F8A3B6, #4FC8D8)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13906",
+    "productUrl": "https://us.store.bambulab.com/products/pla-silk-multi-color",
+    "reorderLabel": "South Beach (13906)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "gradient",
+      "silk-multi-color"
+    ]
+  },
+  {
+    "id": "pla-silk-multi-color-velvet-eclipse",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Silk Multi Color",
+    "color": "Velvet Eclipse",
+    "hex": "#362B4E;#8D466D",
+    "swatch": "linear-gradient(135deg, #362B4E, #8D466D)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13905",
+    "productUrl": "https://us.store.bambulab.com/products/pla-silk-multi-color",
+    "reorderLabel": "Velvet Eclipse (13905)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "gradient",
+      "silk-multi-color"
+    ]
+  },
+  {
+    "id": "pla-silk-plus-baby-blue",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Silk+",
+    "color": "Baby Blue",
+    "hex": "#A8C6EE",
+    "swatch": "#A8C6EE",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13603",
+    "productUrl": "https://us.store.bambulab.com/products/pla-silk-upgrade",
+    "reorderLabel": "Baby Blue (13603)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-silk-plus-blue",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Silk+",
+    "color": "Blue",
+    "hex": "#008BDA",
+    "swatch": "#008BDA",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13604",
+    "productUrl": "https://us.store.bambulab.com/products/pla-silk-upgrade",
+    "reorderLabel": "Blue (13604)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-silk-plus-candy-green",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Silk+",
+    "color": "Candy Green",
+    "hex": "#018814",
+    "swatch": "#018814",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13506",
+    "productUrl": "https://us.store.bambulab.com/products/pla-silk-upgrade",
+    "reorderLabel": "Candy Green (13506)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-silk-plus-candy-red",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Silk+",
+    "color": "Candy Red",
+    "hex": "#D02727",
+    "swatch": "#D02727",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13205",
+    "productUrl": "https://us.store.bambulab.com/products/pla-silk-upgrade",
+    "reorderLabel": "Candy Red (13205)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-silk-plus-champagne",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Silk+",
+    "color": "Champagne",
+    "hex": "#F3CFB2",
+    "swatch": "#F3CFB2",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13404",
+    "productUrl": "https://us.store.bambulab.com/products/pla-silk-upgrade",
+    "reorderLabel": "Champagne (13404)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-silk-plus-gold",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Silk+",
+    "color": "Gold",
+    "hex": "#F4A925",
+    "swatch": "#F4A925",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13405",
+    "productUrl": "https://us.store.bambulab.com/products/pla-silk-upgrade",
+    "reorderLabel": "Gold (13405)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-silk-plus-mint",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Silk+",
+    "color": "Mint",
+    "hex": "#96DCB9",
+    "swatch": "#96DCB9",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13507",
+    "productUrl": "https://us.store.bambulab.com/products/pla-silk-upgrade",
+    "reorderLabel": "Mint (13507)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-silk-plus-pink",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Silk+",
+    "color": "Pink",
+    "hex": "#F7ADA6",
+    "swatch": "#F7ADA6",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13207",
+    "productUrl": "https://us.store.bambulab.com/products/pla-silk-upgrade",
+    "reorderLabel": "Pink (13207)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-silk-plus-purple",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Silk+",
+    "color": "Purple",
+    "hex": "#8671CB",
+    "swatch": "#8671CB",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13702",
+    "productUrl": "https://us.store.bambulab.com/products/pla-silk-upgrade",
+    "reorderLabel": "Purple (13702)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-silk-plus-rose-gold",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Silk+",
+    "color": "Rose Gold",
+    "hex": "#BA9594",
+    "swatch": "#BA9594",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13206",
+    "productUrl": "https://us.store.bambulab.com/products/pla-silk-upgrade",
+    "reorderLabel": "Rose Gold (13206)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-silk-plus-silver",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Silk+",
+    "color": "Silver",
+    "hex": "#C8C8C8",
+    "swatch": "#C8C8C8",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13109",
+    "productUrl": "https://us.store.bambulab.com/products/pla-silk-upgrade",
+    "reorderLabel": "Silver (13109)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-silk-plus-titan-gray",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Silk+",
+    "color": "Titan Gray",
+    "hex": "#5F6367",
+    "swatch": "#5F6367",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13108",
+    "productUrl": "https://us.store.bambulab.com/products/pla-silk-upgrade",
+    "reorderLabel": "Titan Gray (13108)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-silk-plus-white",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Silk+",
+    "color": "White",
+    "hex": "#FFFFFF",
+    "swatch": "#FFFFFF",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13110",
+    "productUrl": "https://us.store.bambulab.com/products/pla-silk-upgrade",
+    "reorderLabel": "White (13110)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-sparkle-alpine-green",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Sparkle",
+    "color": "Alpine Green Sparkle",
+    "hex": "#3F5443",
+    "swatch": "#3F5443",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13501",
+    "productUrl": "https://us.store.bambulab.com/products/pla-sparkle",
+    "reorderLabel": "Alpine Green Sparkle (13501)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-sparkle-classic-gold",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Sparkle",
+    "color": "Classic Gold Sparkle",
+    "hex": "#CEA629",
+    "swatch": "#CEA629",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13402",
+    "productUrl": "https://us.store.bambulab.com/products/pla-sparkle",
+    "reorderLabel": "Classic Gold Sparkle (13402)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-sparkle-crimson-red",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Sparkle",
+    "color": "Crimson Red Sparkle",
+    "hex": "#792B36",
+    "swatch": "#792B36",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13200",
+    "productUrl": "https://us.store.bambulab.com/products/pla-sparkle",
+    "reorderLabel": "Crimson Red Sparkle (13200)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-sparkle-onyx-black",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Sparkle",
+    "color": "Onyx Black Sparkle",
+    "hex": "#2D2B28",
+    "swatch": "#2D2B28",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13101",
+    "productUrl": "https://us.store.bambulab.com/products/pla-sparkle",
+    "reorderLabel": "Onyx Black Sparkle (13101)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-sparkle-royal-purple",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Sparkle",
+    "color": "Royal Purple Sparkle",
+    "hex": "#483D8B",
+    "swatch": "#483D8B",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13700",
+    "productUrl": "https://us.store.bambulab.com/products/pla-sparkle",
+    "reorderLabel": "Royal Purple Sparkle (13700)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-sparkle-slate-gray",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Sparkle",
+    "color": "Slate Gray Sparkle",
+    "hex": "#8E9089",
+    "swatch": "#8E9089",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13102",
+    "productUrl": "https://us.store.bambulab.com/products/pla-sparkle",
+    "reorderLabel": "Slate Gray Sparkle (13102)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-tough-plus-black",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Tough+",
+    "color": "Black",
+    "hex": "#12161A",
+    "swatch": "#12161A",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "12104",
+    "productUrl": "https://us.store.bambulab.com/products/pla-tough-upgrade",
+    "reorderLabel": "Black (12104)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-tough-plus-cyan",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Tough+",
+    "color": "Cyan",
+    "hex": "#00A0DA",
+    "swatch": "#00A0DA",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "12601",
+    "productUrl": "https://us.store.bambulab.com/products/pla-tough-upgrade",
+    "reorderLabel": "Cyan (12601)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-tough-plus-gray",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Tough+",
+    "color": "Gray",
+    "hex": "#8F9398",
+    "swatch": "#8F9398",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "12105",
+    "productUrl": "https://us.store.bambulab.com/products/pla-tough-upgrade",
+    "reorderLabel": "Gray (12105)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-tough-plus-orange",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Tough+",
+    "color": "Orange",
+    "hex": "#E97C27",
+    "swatch": "#E97C27",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "12301",
+    "productUrl": "https://us.store.bambulab.com/products/pla-tough-upgrade",
+    "reorderLabel": "Orange (12301)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-tough-plus-silver",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Tough+",
+    "color": "Silver",
+    "hex": "#C0C4CB",
+    "swatch": "#C0C4CB",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "12106",
+    "productUrl": "https://us.store.bambulab.com/products/pla-tough-upgrade",
+    "reorderLabel": "Silver (12106)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-tough-plus-white",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Tough+",
+    "color": "White",
+    "hex": "#F8F8F5",
+    "swatch": "#F8F8F5",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "12107",
+    "productUrl": "https://us.store.bambulab.com/products/pla-tough-upgrade",
+    "reorderLabel": "White (12107)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-tough-plus-yellow",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Tough+",
+    "color": "Yellow",
+    "hex": "#F0D54A",
+    "swatch": "#F0D54A",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "12401",
+    "productUrl": "https://us.store.bambulab.com/products/pla-tough-upgrade",
+    "reorderLabel": "Yellow (12401)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-translucent-blue",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Translucent",
+    "color": "Blue",
+    "hex": "#4A8DFF",
+    "swatch": "linear-gradient(135deg, rgba(255,255,255,0.22), #4A8DFF)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13611",
+    "productUrl": "https://us.store.bambulab.com/products/pla-translucent",
+    "reorderLabel": "Blue (13611)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "translucent"
+    ]
+  },
+  {
+    "id": "pla-translucent-cherry-pink",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Translucent",
+    "color": "Cherry Pink",
+    "hex": "#F2A1B1",
+    "swatch": "linear-gradient(135deg, rgba(255,255,255,0.22), #F2A1B1)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13211",
+    "productUrl": "https://us.store.bambulab.com/products/pla-translucent",
+    "reorderLabel": "Cherry Pink (13211)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "translucent"
+    ]
+  },
+  {
+    "id": "pla-translucent-ice-blue",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Translucent",
+    "color": "Ice Blue",
+    "hex": "#A9D7F2",
+    "swatch": "linear-gradient(135deg, rgba(255,255,255,0.22), #A9D7F2)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13610",
+    "productUrl": "https://us.store.bambulab.com/products/pla-translucent",
+    "reorderLabel": "Ice Blue (13610)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "translucent"
+    ]
+  },
+  {
+    "id": "pla-translucent-lavender",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Translucent",
+    "color": "Lavender",
+    "hex": "#C2ACF0",
+    "swatch": "linear-gradient(135deg, rgba(255,255,255,0.22), #C2ACF0)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13711",
+    "productUrl": "https://us.store.bambulab.com/products/pla-translucent",
+    "reorderLabel": "Lavender (13711)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "translucent"
+    ]
+  },
+  {
+    "id": "pla-translucent-light-jade",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Translucent",
+    "color": "Light Jade",
+    "hex": "#86D8C2",
+    "swatch": "linear-gradient(135deg, rgba(255,255,255,0.22), #86D8C2)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13510",
+    "productUrl": "https://us.store.bambulab.com/products/pla-translucent",
+    "reorderLabel": "Light Jade (13510)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "translucent"
+    ]
+  },
+  {
+    "id": "pla-translucent-mellow-yellow",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Translucent",
+    "color": "Mellow Yellow",
+    "hex": "#F4E18C",
+    "swatch": "linear-gradient(135deg, rgba(255,255,255,0.22), #F4E18C)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13410",
+    "productUrl": "https://us.store.bambulab.com/products/pla-translucent",
+    "reorderLabel": "Mellow Yellow (13410)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "translucent"
+    ]
+  },
+  {
+    "id": "pla-translucent-orange",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Translucent",
+    "color": "Orange",
+    "hex": "#FFAE61",
+    "swatch": "linear-gradient(135deg, rgba(255,255,255,0.22), #FFAE61)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13301",
+    "productUrl": "https://us.store.bambulab.com/products/pla-translucent",
+    "reorderLabel": "Orange (13301)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "translucent"
+    ]
+  },
+  {
+    "id": "pla-translucent-purple",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Translucent",
+    "color": "Purple",
+    "hex": "#A783E6",
+    "swatch": "linear-gradient(135deg, rgba(255,255,255,0.22), #A783E6)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13710",
+    "productUrl": "https://us.store.bambulab.com/products/pla-translucent",
+    "reorderLabel": "Purple (13710)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "translucent"
+    ]
+  },
+  {
+    "id": "pla-translucent-red",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Translucent",
+    "color": "Red",
+    "hex": "#E67B7E",
+    "swatch": "linear-gradient(135deg, rgba(255,255,255,0.22), #E67B7E)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13210",
+    "productUrl": "https://us.store.bambulab.com/products/pla-translucent",
+    "reorderLabel": "Red (13210)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "translucent"
+    ]
+  },
+  {
+    "id": "pla-translucent-teal",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Translucent",
+    "color": "Teal",
+    "hex": "#6FD8D0",
+    "swatch": "linear-gradient(135deg, rgba(255,255,255,0.22), #6FD8D0)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13612",
+    "productUrl": "https://us.store.bambulab.com/products/pla-translucent",
+    "reorderLabel": "Teal (13612)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "translucent"
+    ]
+  },
+  {
+    "id": "pla-wood-black-walnut",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Wood",
+    "color": "Black Walnut",
+    "hex": "#4F3F24",
+    "swatch": "#4F3F24",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13107",
+    "productUrl": "https://us.store.bambulab.com/products/pla-wood",
+    "reorderLabel": "Black Walnut (13107)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-wood-classic-birch",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Wood",
+    "color": "Classic Birch",
+    "hex": "#918669",
+    "swatch": "#918669",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13505",
+    "productUrl": "https://us.store.bambulab.com/products/pla-wood",
+    "reorderLabel": "Classic Birch (13505)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-wood-clay-brown",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Wood",
+    "color": "Clay Brown",
+    "hex": "#995F11",
+    "swatch": "#995F11",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13801",
+    "productUrl": "https://us.store.bambulab.com/products/pla-wood",
+    "reorderLabel": "Clay Brown (13801)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-wood-ochre-yellow",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Wood",
+    "color": "Ochre Yellow",
+    "hex": "#C98935",
+    "swatch": "#C98935",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13403",
+    "productUrl": "https://us.store.bambulab.com/products/pla-wood",
+    "reorderLabel": "Ochre Yellow (13403)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-wood-rosewood",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Wood",
+    "color": "Rosewood",
+    "hex": "#4C241C",
+    "swatch": "#4C241C",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13204",
+    "productUrl": "https://us.store.bambulab.com/products/pla-wood",
+    "reorderLabel": "Rosewood (13204)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-wood-white-oak",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA Wood",
+    "color": "White Oak",
+    "hex": "#D6CCA3",
+    "swatch": "#D6CCA3",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "13106",
+    "productUrl": "https://us.store.bambulab.com/products/pla-wood",
+    "reorderLabel": "White Oak (13106)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "pla-cf-black",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA-CF",
+    "color": "Black",
+    "hex": "#000000",
+    "swatch": "linear-gradient(180deg, rgba(255,255,255,0.06), rgba(0,0,0,0.12)), repeating-linear-gradient(135deg, rgba(255,255,255,0.1) 0 2px, rgba(0,0,0,0.08) 2px 7px), linear-gradient(135deg, #6E737D 0%, #000000 48%, #050607 100%)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "14100",
+    "productUrl": "https://us.store.bambulab.com/products/pla-cf",
+    "reorderLabel": "Black (14100)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "carbon-fiber"
+    ]
+  },
+  {
+    "id": "pla-cf-burgundy-red",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA-CF",
+    "color": "Burgundy Red",
+    "hex": "#951E23",
+    "swatch": "linear-gradient(180deg, rgba(255,255,255,0.06), rgba(0,0,0,0.12)), repeating-linear-gradient(135deg, rgba(255,255,255,0.1) 0 2px, rgba(0,0,0,0.08) 2px 7px), linear-gradient(135deg, #C27A80 0%, #951E23 48%, #35181A 100%)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "14200",
+    "productUrl": "https://us.store.bambulab.com/products/pla-cf",
+    "reorderLabel": "Burgundy Red (14200)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "carbon-fiber"
+    ]
+  },
+  {
+    "id": "pla-cf-iris-purple",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA-CF",
+    "color": "Iris Purple",
+    "hex": "#69398E",
+    "swatch": "linear-gradient(180deg, rgba(255,255,255,0.06), rgba(0,0,0,0.12)), repeating-linear-gradient(135deg, rgba(255,255,255,0.1) 0 2px, rgba(0,0,0,0.08) 2px 7px), linear-gradient(135deg, #B498C9 0%, #69398E 48%, #2D1B3B 100%)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "14700",
+    "productUrl": "https://us.store.bambulab.com/products/pla-cf",
+    "reorderLabel": "Iris Purple (14700)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "carbon-fiber"
+    ]
+  },
+  {
+    "id": "pla-cf-jeans-blue",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA-CF",
+    "color": "Jeans Blue",
+    "hex": "#6E88BC",
+    "swatch": "linear-gradient(180deg, rgba(255,255,255,0.06), rgba(0,0,0,0.12)), repeating-linear-gradient(135deg, rgba(255,255,255,0.1) 0 2px, rgba(0,0,0,0.08) 2px 7px), linear-gradient(135deg, #B7C7E1 0%, #6E88BC 48%, #243248 100%)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "14600",
+    "productUrl": "https://us.store.bambulab.com/products/pla-cf",
+    "reorderLabel": "Jeans Blue (14600)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "carbon-fiber"
+    ]
+  },
+  {
+    "id": "pla-cf-lava-gray",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA-CF",
+    "color": "Lava Gray",
+    "hex": "#4D5054",
+    "swatch": "linear-gradient(180deg, rgba(255,255,255,0.06), rgba(0,0,0,0.12)), repeating-linear-gradient(135deg, rgba(255,255,255,0.1) 0 2px, rgba(0,0,0,0.08) 2px 7px), linear-gradient(135deg, #9BA1A8 0%, #4D5054 48%, #1A1D21 100%)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "14101",
+    "productUrl": "https://us.store.bambulab.com/products/pla-cf",
+    "reorderLabel": "Lava Gray (14101)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "carbon-fiber"
+    ]
+  },
+  {
+    "id": "pla-cf-matcha-green",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA-CF",
+    "color": "Matcha Green",
+    "hex": "#5C9748",
+    "swatch": "linear-gradient(180deg, rgba(255,255,255,0.06), rgba(0,0,0,0.12)), repeating-linear-gradient(135deg, rgba(255,255,255,0.1) 0 2px, rgba(0,0,0,0.08) 2px 7px), linear-gradient(135deg, #A9C39A 0%, #5C9748 48%, #21311F 100%)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "14500",
+    "productUrl": "https://us.store.bambulab.com/products/pla-cf",
+    "reorderLabel": "Matcha Green (14500)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "carbon-fiber"
+    ]
+  },
+  {
+    "id": "pla-cf-royal-blue",
+    "brand": "Bambu Lab",
+    "family": "pla",
+    "material": "PLA-CF",
+    "color": "Royal Blue",
+    "hex": "#2842AD",
+    "swatch": "linear-gradient(180deg, rgba(255,255,255,0.06), rgba(0,0,0,0.12)), repeating-linear-gradient(135deg, rgba(255,255,255,0.1) 0 2px, rgba(0,0,0,0.08) 2px 7px), linear-gradient(135deg, #8AA0E3 0%, #2842AD 48%, #17234D 100%)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "14601",
+    "productUrl": "https://us.store.bambulab.com/products/pla-cf",
+    "reorderLabel": "Royal Blue (14601)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source",
+      "carbon-fiber"
+    ]
+  },
+  {
+    "id": "pva-clear",
+    "brand": "Bambu Lab",
+    "family": "support",
+    "material": "PVA",
+    "color": "Clear",
+    "hex": "#F0F1A8",
+    "swatch": "linear-gradient(135deg, rgba(255,255,255,0.22), #F0F1A8)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/pva",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "support-material",
+      "water-soluble",
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "support-for-abs-white",
+    "brand": "Bambu Lab",
+    "family": "support",
+    "material": "Support for ABS",
+    "color": "White",
+    "hex": "#FFFFFF",
+    "swatch": "#FFFFFF",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/support-for-abs",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "support-material",
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "support-for-pa-pet-green",
+    "brand": "Bambu Lab",
+    "family": "support",
+    "material": "Support for PA/PET",
+    "color": "Green",
+    "hex": "#00AE42",
+    "swatch": "#00AE42",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/support-for-pa-pet",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "support-material",
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "support-for-pla-black",
+    "brand": "Bambu Lab",
+    "family": "support",
+    "material": "Support for PLA",
+    "color": "Black",
+    "hex": "#000000",
+    "swatch": "#000000",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/support-for-pla-new",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "support-material",
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "support-for-pla-white",
+    "brand": "Bambu Lab",
+    "family": "support",
+    "material": "Support for PLA",
+    "color": "White",
+    "hex": "#FFFFFF",
+    "swatch": "#FFFFFF",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/support-for-pla-new",
+    "reorderLabel": "",
+    "notes": "",
+    "tags": [
+      "support-material",
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "support-for-pla-petg-nature",
+    "brand": "Bambu Lab",
+    "family": "support",
+    "material": "Support for PLA/PETG",
+    "color": "Nature",
+    "hex": "#DDD6C7",
+    "swatch": "#DDD6C7",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "",
+    "productUrl": "https://us.store.bambulab.com/products/support-for-pla-petg",
+    "reorderLabel": "",
+    "notes": "Official comparison table lists this support color as Nature.",
+    "tags": [
+      "support-material",
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "tpu-85a-tpu-90a-black",
+    "brand": "Bambu Lab",
+    "family": "tpu",
+    "material": "TPU 85A / TPU 90A",
+    "color": "Black",
+    "hex": "#000000",
+    "swatch": "#000000",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "51107",
+    "productUrl": "https://us.store.bambulab.com/products/tpu-85a-tpu-90a",
+    "reorderLabel": "Black (51107)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "tpu-85a-tpu-90a-blaze",
+    "brand": "Bambu Lab",
+    "family": "tpu",
+    "material": "TPU 85A / TPU 90A",
+    "color": "Blaze",
+    "hex": "#F1AAA8;#D21B3C",
+    "swatch": "linear-gradient(135deg, #F1AAA8, #D21B3C)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "51901",
+    "productUrl": "https://us.store.bambulab.com/products/tpu-85a-tpu-90a",
+    "reorderLabel": "Blaze (51901)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "tpu-85a-tpu-90a-cocoa-brown",
+    "brand": "Bambu Lab",
+    "family": "tpu",
+    "material": "TPU 85A / TPU 90A",
+    "color": "Cocoa Brown",
+    "hex": "#8E6246",
+    "swatch": "#8E6246",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "51800",
+    "productUrl": "https://us.store.bambulab.com/products/tpu-85a-tpu-90a",
+    "reorderLabel": "Cocoa Brown (51800)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "tpu-85a-tpu-90a-crystal-blue",
+    "brand": "Bambu Lab",
+    "family": "tpu",
+    "material": "TPU 85A / TPU 90A",
+    "color": "Crystal Blue",
+    "hex": "#5CC4EA",
+    "swatch": "#5CC4EA",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "51601",
+    "productUrl": "https://us.store.bambulab.com/products/tpu-85a-tpu-90a",
+    "reorderLabel": "Crystal Blue (51601)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "tpu-85a-tpu-90a-flesh",
+    "brand": "Bambu Lab",
+    "family": "tpu",
+    "material": "TPU 85A / TPU 90A",
+    "color": "Flesh",
+    "hex": "#F3C4AC",
+    "swatch": "#F3C4AC",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "51201",
+    "productUrl": "https://us.store.bambulab.com/products/tpu-85a-tpu-90a",
+    "reorderLabel": "Flesh (51201)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "tpu-85a-tpu-90a-frozen",
+    "brand": "Bambu Lab",
+    "family": "tpu",
+    "material": "TPU 85A / TPU 90A",
+    "color": "Frozen",
+    "hex": "#FFFFFF;#40B6E4",
+    "swatch": "linear-gradient(135deg, #FFFFFF, #40B6E4)",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "51900",
+    "productUrl": "https://us.store.bambulab.com/products/tpu-85a-tpu-90a",
+    "reorderLabel": "Frozen (51900)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "tpu-85a-tpu-90a-grape-jelly",
+    "brand": "Bambu Lab",
+    "family": "tpu",
+    "material": "TPU 85A / TPU 90A",
+    "color": "Grape Jelly",
+    "hex": "#8A62B5",
+    "swatch": "#8A62B5",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "51700",
+    "productUrl": "https://us.store.bambulab.com/products/tpu-85a-tpu-90a",
+    "reorderLabel": "Grape Jelly (51700)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "tpu-85a-tpu-90a-light-cyan",
+    "brand": "Bambu Lab",
+    "family": "tpu",
+    "material": "TPU 85A / TPU 90A",
+    "color": "Light Cyan",
+    "hex": "#C3E2D6",
+    "swatch": "#C3E2D6",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "51500",
+    "productUrl": "https://us.store.bambulab.com/products/tpu-85a-tpu-90a",
+    "reorderLabel": "Light Cyan (51500)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "tpu-85a-tpu-90a-lime-green",
+    "brand": "Bambu Lab",
+    "family": "tpu",
+    "material": "TPU 85A / TPU 90A",
+    "color": "Lime Green",
+    "hex": "#95D84B",
+    "swatch": "#95D84B",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "51501",
+    "productUrl": "https://us.store.bambulab.com/products/tpu-85a-tpu-90a",
+    "reorderLabel": "Lime Green (51501)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "tpu-85a-tpu-90a-neon-orange",
+    "brand": "Bambu Lab",
+    "family": "tpu",
+    "material": "TPU 85A / TPU 90A",
+    "color": "Neon Orange",
+    "hex": "#F68B1B",
+    "swatch": "#F68B1B",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "51305",
+    "productUrl": "https://us.store.bambulab.com/products/tpu-85a-tpu-90a",
+    "reorderLabel": "Neon Orange (51305)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "tpu-85a-tpu-90a-quicksilver",
+    "brand": "Bambu Lab",
+    "family": "tpu",
+    "material": "TPU 85A / TPU 90A",
+    "color": "Quicksilver",
+    "hex": "#A9AFB5",
+    "swatch": "#A9AFB5",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "51106",
+    "productUrl": "https://us.store.bambulab.com/products/tpu-85a-tpu-90a",
+    "reorderLabel": "Quicksilver (51106)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "tpu-85a-tpu-90a-white",
+    "brand": "Bambu Lab",
+    "family": "tpu",
+    "material": "TPU 85A / TPU 90A",
+    "color": "White",
+    "hex": "#FFFFFF",
+    "swatch": "#FFFFFF",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "51105",
+    "productUrl": "https://us.store.bambulab.com/products/tpu-85a-tpu-90a",
+    "reorderLabel": "White (51105)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "tpu-95a-hf-black",
+    "brand": "Bambu Lab",
+    "family": "tpu",
+    "material": "TPU 95A HF",
+    "color": "Black",
+    "hex": "#101820",
+    "swatch": "#101820",
+    "amsCompatible": false,
+    "active": true,
+    "bambuCode": "51100",
+    "productUrl": "https://us.store.bambulab.com/products/tpu-95a-hf",
+    "reorderLabel": "Black (51100)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "tpu-95a-hf-blue",
+    "brand": "Bambu Lab",
+    "family": "tpu",
+    "material": "TPU 95A HF",
+    "color": "Blue",
+    "hex": "#0072CE",
+    "swatch": "#0072CE",
+    "amsCompatible": false,
+    "active": true,
+    "bambuCode": "53600",
+    "productUrl": "https://us.store.bambulab.com/products/tpu-95a-hf",
+    "reorderLabel": "Blue (53600)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "tpu-95a-hf-gray",
+    "brand": "Bambu Lab",
+    "family": "tpu",
+    "material": "TPU 95A HF",
+    "color": "Gray",
+    "hex": "#898D8D",
+    "swatch": "#898D8D",
+    "amsCompatible": false,
+    "active": true,
+    "bambuCode": "53102",
+    "productUrl": "https://us.store.bambulab.com/products/tpu-95a-hf",
+    "reorderLabel": "Gray (53102)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "tpu-95a-hf-red",
+    "brand": "Bambu Lab",
+    "family": "tpu",
+    "material": "TPU 95A HF",
+    "color": "Red",
+    "hex": "#C8102E",
+    "swatch": "#C8102E",
+    "amsCompatible": false,
+    "active": true,
+    "bambuCode": "53200",
+    "productUrl": "https://us.store.bambulab.com/products/tpu-95a-hf",
+    "reorderLabel": "Red (53200)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "tpu-95a-hf-white",
+    "brand": "Bambu Lab",
+    "family": "tpu",
+    "material": "TPU 95A HF",
+    "color": "White",
+    "hex": "#FFFFFF",
+    "swatch": "#FFFFFF",
+    "amsCompatible": false,
+    "active": true,
+    "bambuCode": "53100",
+    "productUrl": "https://us.store.bambulab.com/products/tpu-95a-hf",
+    "reorderLabel": "White (53100)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "tpu-95a-hf-yellow",
+    "brand": "Bambu Lab",
+    "family": "tpu",
+    "material": "TPU 95A HF",
+    "color": "Yellow",
+    "hex": "#F3E600",
+    "swatch": "#F3E600",
+    "amsCompatible": false,
+    "active": true,
+    "bambuCode": "53400",
+    "productUrl": "https://us.store.bambulab.com/products/tpu-95a-hf",
+    "reorderLabel": "Yellow (53400)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "tpu-for-ams-black",
+    "brand": "Bambu Lab",
+    "family": "tpu",
+    "material": "TPU for AMS",
+    "color": "Black",
+    "hex": "#000000",
+    "swatch": "#000000",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "51100",
+    "productUrl": "https://us.store.bambulab.com/products/tpu-for-ams",
+    "reorderLabel": "Black (51100)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "tpu-for-ams-blue",
+    "brand": "Bambu Lab",
+    "family": "tpu",
+    "material": "TPU for AMS",
+    "color": "Blue",
+    "hex": "#5898DD",
+    "swatch": "#5898DD",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "51600",
+    "productUrl": "https://us.store.bambulab.com/products/tpu-for-ams",
+    "reorderLabel": "Blue (51600)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "tpu-for-ams-gray",
+    "brand": "Bambu Lab",
+    "family": "tpu",
+    "material": "TPU for AMS",
+    "color": "Gray",
+    "hex": "#939393",
+    "swatch": "#939393",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "51101",
+    "productUrl": "https://us.store.bambulab.com/products/tpu-for-ams",
+    "reorderLabel": "Gray (51101)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "tpu-for-ams-neon-green",
+    "brand": "Bambu Lab",
+    "family": "tpu",
+    "material": "TPU for AMS",
+    "color": "Neon Green",
+    "hex": "#90FF1A",
+    "swatch": "#90FF1A",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "53500",
+    "productUrl": "https://us.store.bambulab.com/products/tpu-for-ams",
+    "reorderLabel": "Neon Green (53500)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "tpu-for-ams-red",
+    "brand": "Bambu Lab",
+    "family": "tpu",
+    "material": "TPU for AMS",
+    "color": "Red",
+    "hex": "#ED0000",
+    "swatch": "#ED0000",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "51200",
+    "productUrl": "https://us.store.bambulab.com/products/tpu-for-ams",
+    "reorderLabel": "Red (51200)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "tpu-for-ams-white",
+    "brand": "Bambu Lab",
+    "family": "tpu",
+    "material": "TPU for AMS",
+    "color": "White",
+    "hex": "#FFFFFF",
+    "swatch": "#FFFFFF",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "51102",
+    "productUrl": "https://us.store.bambulab.com/products/tpu-for-ams",
+    "reorderLabel": "White (51102)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  },
+  {
+    "id": "tpu-for-ams-yellow",
+    "brand": "Bambu Lab",
+    "family": "tpu",
+    "material": "TPU for AMS",
+    "color": "Yellow",
+    "hex": "#F9EF41",
+    "swatch": "#F9EF41",
+    "amsCompatible": true,
+    "active": true,
+    "bambuCode": "51400",
+    "productUrl": "https://us.store.bambulab.com/products/tpu-for-ams",
+    "reorderLabel": "Yellow (51400)",
+    "notes": "",
+    "tags": [
+      "official-bambu-source"
+    ]
+  }
+]

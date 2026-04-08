@@ -1,0 +1,18 @@
+[
+  { "catalogId": "pla-basic-jade-white", "project": "Gridfinity bins", "grams": 84, "date": "2026-04-07" },
+  { "catalogId": "pla-basic-black", "project": "Spool core clips", "grams": 36, "date": "2026-04-03" },
+  { "catalogId": "pla-basic-red", "project": "Raspberry Pi case", "grams": 63, "date": "2026-03-19" },
+  { "catalogId": "pla-matte-charcoal-black", "project": "Drawer labels", "grams": 92, "date": "2026-04-06" },
+  { "catalogId": "pla-matte-marine-blue", "project": "Benchy batch", "grams": 48, "date": "2026-03-28" },
+  { "catalogId": "pla-matte-ivory-white", "project": "Cable combs", "grams": 61, "date": "2026-03-26" },
+  { "catalogId": "pla-matte-dark-blue", "project": "Desk dock shell", "grams": 128, "date": "2026-03-31" },
+  { "catalogId": "pla-wood-rosewood", "project": "Planter sleeve", "grams": 97, "date": "2026-03-10" },
+  { "catalogId": "pla-sparkle-royal-purple", "project": "Gift token tray", "grams": 54, "date": "2026-02-22" },
+  { "catalogId": "petg-hf-blue", "project": "Hydration cap prototype", "grams": 145, "date": "2026-03-21" },
+  { "catalogId": "petg-hf-black", "project": "Jig brackets", "grams": 188, "date": "2026-03-30" },
+  { "catalogId": "petg-hf-gray", "project": "Router dust port", "grams": 122, "date": "2026-03-25" },
+  { "catalogId": "tpu-for-ams-black", "project": "Foot dampers", "grams": 74, "date": "2026-03-14" },
+  { "catalogId": "asa-black", "project": "Enclosure clips", "grams": 96, "date": "2026-02-27" },
+  { "catalogId": "asa-blue", "project": "Vent louvers", "grams": 111, "date": "2026-03-08" },
+  { "catalogId": "paht-cf-black", "project": "Toolhead bracket", "grams": 286, "date": "2026-03-11" }
+]
